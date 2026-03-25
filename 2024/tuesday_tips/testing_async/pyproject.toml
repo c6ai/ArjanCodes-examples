@@ -9,7 +9,7 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = "^3.12"
 pytest-asyncio = "^0.23.4"
-aiohttp = "^3.9.2"
+aiohttp = "^3.13.3"
 
 
 [build-system]
